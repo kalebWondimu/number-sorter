@@ -1,0 +1,94 @@
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing:border-box;
+    }
+
+    body{
+        background-color: rgb(26, 26, 51);
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header > h1{
+        font-weight: 700;
+        font-size:3rem;
+        text-align: center;
+        padding: 20px;
+    }
+
+        h2 {
+        font-size: 2rem;
+        text-align: center;
+        padding-top: 40px;
+        padding-bottom: 10px;
+    }
+
+
+    select{
+        padding: 10px;
+        font-size: 1.5rem;
+        font-weight: 400;
+        overflow:auto;
+        cursor: pointer;
+    }
+
+    
+    .selectors::before, .output-container::before{
+        content: "[";
+        font-size:3.5rem;
+        color: white;
+        padding-right: 10px;
+            margin-top: -15px;
+    }
+
+    .selectors::after, .output-container::after{
+        content: "]";
+        font-size:3.5rem;
+        color: white;
+        padding-left: 10px;
+        margin-top: -15px;
+    }
+
+        
+
+    .selectors{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        margin: 25px 0;
+    }
+
+    .comma{
+        font-size: 3rem;
+        font-weight: 500;
+        padding-right:10px;
+    }
+
+    #sort-btn{
+        padding: 12px 250px;
+        background-color: rgb(255, 187, 60);
+        font-size:2rem;
+        margin: 0 auto;
+        display: block;
+        margin-bottom:30px;
+        cursor: pointer;
+    }
+
+    .output-container{
+        margin:10px auto ;
+        display: flex;
+        justify-content: center;
+        gap: 35px;
+        font-size:3rem;
+        padding: 0 15px;
+    }
+
+    .output-container > span::after{
+        content: ",";
+        font-size: 3rem;
+    }
+    .output-container > span:last-child::after{
+        content: "";
+    }
